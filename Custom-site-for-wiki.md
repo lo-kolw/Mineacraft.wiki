@@ -12,3 +12,4 @@ Did you know that Mineacraft was built with three.js on the web?
 
 # Read more about it in our other topics.
 
+> Home page
